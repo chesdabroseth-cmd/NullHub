@@ -557,7 +557,6 @@ UI.drawIcon = drawIcon
   local iconPx = 1
   local b=mk('TextButton',{Name=name,AutoButtonColor=false,BackgroundColor3=TH.card,BorderSizePixel=0,Size=UDim2.new(1,0,0,34),LayoutOrder=i,Text=name,Font=Enum.Font.GothamMedium,TextSize=12,TextColor3=TH.sub,TextXAlignment=Enum.TextXAlignment.Left,TextTruncate=Enum.TextTruncate.AtEnd},side)
   drawIcon(b, TAB_ICON[name] or 'farm', iconPx, 2)
-  b.UIListLayout=nil
   local padF=mk('Frame',{Name='IconPad',BackgroundTransparency=1,Size=UDim2.fromOffset(18,34)},b)
   local bCap=mk('TextLabel',{Name='Cap2',BackgroundTransparency=1,Font=Enum.Font.GothamMedium,TextSize=12,TextColor3=TH.sub,TextXAlignment=Enum.TextXAlignment.Left,TextTruncate=Enum.TextTruncate.AtEnd,Position=UDim2.fromOffset(20,0),Size=UDim2.new(1,-20,1,0),Text=name},b)
   b.Text=''  -- text moved to overlay label so the icon can sit on the left
