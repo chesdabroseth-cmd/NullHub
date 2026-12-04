@@ -1,4 +1,3 @@
-
 local source=[==========[local core=[========[-- MASAO: live-data quest farming. Starts OFF; direct attacks target quest NPC enemies only.
 local Players=game:GetService('Players')
 local TweenService=game:GetService('TweenService')
